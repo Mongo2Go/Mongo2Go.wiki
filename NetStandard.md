@@ -5,7 +5,8 @@ see [Introducing .NET Standard
 
 ![.NET Standard Version](images/std_14.png)
 
-From the upper version matrix table – .NET Core 1.0 targeted the .NET Standard version 1.6 it will work with all the lower versions of 1.0 – 1.5.
+From the upper version matrix table – .NET Core 1.0 targets the .NET Standard version 1.6.  
+It will work with all the lower versions of 1.0 – 1.5.
 
 ## How to Multitarget (TODO!)
 
